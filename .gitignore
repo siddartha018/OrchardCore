@@ -211,3 +211,4 @@ src/Templates/**/content/**/.template.config/
 
 # BenchmarkDotNet artifacts
 BenchmarkDotNet.Artifacts
+config.bat
