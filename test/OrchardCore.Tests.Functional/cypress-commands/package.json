@@ -22,7 +22,7 @@
     "testing"
   ],
   "scripts": {
-    "build": "rollup -c --bundleConfigAsCjs",
+    "build": "node init && rollup -c --bundleConfigAsCjs",
     "watch": "rollup -c -w"
   },
   "dependencies": {

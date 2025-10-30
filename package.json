@@ -7,7 +7,7 @@
     "gulp-build": "gulp build",
     "gulp-watch": "gulp watch",
     "gulp-rebuild": "gulp rebuild",
-    "build": "assets-manager build",
+    "build": "node init && assets-manager build",
     "host": "assets-manager host",
     "copy": "assets-manager copy",
     "watch": "assets-manager watch",

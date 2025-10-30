@@ -1,5 +1,7 @@
 {
     "recommendations": [
-        "tobermory.es6-string-html",
+        "myml.vscode-markdown-plantuml-preview",
+        "esbenp.prettier-vscode",
+        "jebbs.plantuml"
     ]
 }
